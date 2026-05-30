@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "outDir": "dist-server",
+    "declaration": false,
+    "declarationMap": false
+  },
+  "include": ["src/server.ts"]
+}

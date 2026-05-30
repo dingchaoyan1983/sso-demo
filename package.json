@@ -1,0 +1,19 @@
+{
+  "name": "sso-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "pnpm --parallel -r start",
+    "start:auth": "pnpm --filter @sso-demo/auth-server start",
+    "start:app1": "pnpm --filter @sso-demo/app1 start",
+    "start:app2": "pnpm --filter @sso-demo/app2 start",
+    "dev": "pnpm --parallel -r dev",
+    "dev:auth": "pnpm --filter @sso-demo/auth-server dev",
+    "dev:app1": "pnpm --filter @sso-demo/app1 dev",
+    "dev:app2": "pnpm --filter @sso-demo/app2 dev",
+    "build": "pnpm -r build"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
